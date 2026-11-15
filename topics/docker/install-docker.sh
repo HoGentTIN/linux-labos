@@ -88,3 +88,6 @@ else
         portainer/portainer-ce
 fi
 
+log "Done!"
+log "Log out and back in, or run the following to start using docker:"
+log "newgrp docker"
