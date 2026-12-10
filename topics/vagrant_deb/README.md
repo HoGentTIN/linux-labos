@@ -67,7 +67,11 @@ Nog enkele nuttige commando's:
 
 ## Opdracht
 
-1. De database op de `db`-VM is al geïnstalleerd, maar is nog leeg. Zorg er voor dat de SQL-code uit de labo-opdracht [webserver_deb](../webserver_deb/README.md) wordt toegevoegd aan het provisioning-script van de `db`-VM, zodat de database automatisch wordt gevuld met wat demo-data. Vervang alle hard-coded waarden (zoals databasenaam, gebruikersnaam, wachtwoord) in het SQL-script door de variabelen die al gedefinieerd zijn in het provisioning-script.
+1. De database op de `db`-VM is al geïnstalleerd, maar is nog leeg. Zorg er voor dat de SQL-code uit de labo-opdracht [webserver_deb](../webserver_deb/README.md) wordt toegevoegd aan het provisioning-script van de `db`-VM, zodat de database automatisch wordt gevuld met wat demo-data.
+
+    Vervang alle hard-coded waarden (zoals databasenaam, gebruikersnaam, wachtwoord) in het SQL-script door de variabelen die al gedefinieerd zijn in het provisioning-script.
+
+    Let er ook op dat in de webserveropstelling de database en webserver op dezelfde VM draaiden, terwijl ze nu op aparte VMs staan. Je zal dus enkele instellingen moeten aanpassen zodat de database bereikbaar is vanaf de `web`-VM.
 
 2. Als je de `web`-VM opstart zal je merken dat deze VM nog grotendeels "leeg" is. Zorg er voor dat dit een volwaardige webserver wordt. Dit proces moet volledig geautomatiseerd gebeuren. Je vult de nodige stappen aan in het script [provisioning/web.sh](provisioning/web.sh).
 
